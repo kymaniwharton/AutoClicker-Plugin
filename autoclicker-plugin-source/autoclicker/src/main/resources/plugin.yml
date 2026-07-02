@@ -2,7 +2,7 @@ name: AutoClicker
 version: '1.0.0'
 main: com.boxpix.autoclicker.AutoClickerPlugin
 api-version: '1.21'
-author: Boxpix
+author: Mctrrm
 description: Simple per-player autoclicker toggle with configurable tick delay.
 
 commands:
